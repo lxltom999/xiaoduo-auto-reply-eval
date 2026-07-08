@@ -1,5 +1,7 @@
 # 自动回复质量评估系统
 
+> GitHub: https://github.com/lxltom999/xiaoduo-auto-reply-eval
+
 ## 项目概述
 
 本项目实现对电商客服自动回复的质量自动化评估。针对 20 条自动回复，从 4 个维度进行量化评分，并与人工标注参考进行交叉验证。
